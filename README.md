@@ -18,57 +18,57 @@ Sistem E-Learning adalah platform pembelajaran online yang memungkinkan:
 
 ```
 cbt-app/
-├── app/                          # Logika utama aplikasi
+├── app/
 │   ├── Http/
-│   │   └── Controllers/          # Controller untuk handle request
-│   │       ├── AuthController.php        # Login, Register, Logout
-│   │       ├── DashboardController.php   # Dashboard per role
-│   │       ├── ClassroomController.php   # CRUD Kelas
-│   │       ├── MaterialController.php    # CRUD Materi
-│   │       ├── StudentController.php     # Enrollment siswa
-│   │       └── ActivityController.php    # Tracking aktivitas
+│   │   └── Controllers/
+│   │       ├── AuthController.php
+│   │       ├── DashboardController.php
+│   │       ├── ClassroomController.php
+│   │       ├── MaterialController.php
+│   │       ├── StudentController.php
+│   │       └── ActivityController.php
 │   │
-│   └── Models/                   # Model database (Eloquent)
-│       ├── User.php              # Model user dengan role
-│       ├── Classroom.php         # Model kelas
-│       ├── Material.php          # Model materi pembelajaran
-│       └── LearningActivity.php  # Model tracking aktivitas
+│   └── Models/
+│       ├── User.php
+│       ├── Classroom.php
+│       ├── Material.php
+│       └── LearningActivity.php
 │
 ├── database/
-│   ├── migrations/               # Struktur tabel database
+│   ├── migrations/
 │   │   ├── create_users_table.php
 │   │   ├── create_classrooms_table.php
 │   │   ├── create_class_student_table.php
 │   │   ├── create_materials_table.php
 │   │   └── create_learning_activities_table.php
 │   │
-│   └── seeders/                  # Data contoh untuk testing
+│   └── seeders/
 │       └── DatabaseSeeder.php
 │
 ├── resources/
-│   ├── views/                    # Tampilan HTML (Blade)
-│   │   ├── layouts/              # Template utama
-│   │   │   ├── app.blade.php     # Layout untuk user login
-│   │   │   └── guest.blade.php   # Layout untuk halaman auth
-│   │   ├── auth/                 # Halaman login/register
-│   │   ├── dashboard/            # Dashboard per role
-│   │   ├── classrooms/           # CRUD kelas
-│   │   ├── materials/            # CRUD materi
-│   │   ├── student/              # Halaman siswa
-│   │   └── activities/           # Rekap aktivitas
+│   ├── views/
+│   │   ├── layouts/
+│   │   │   ├── app.blade.php
+│   │   │   └── guest.blade.php
+│   │   ├── auth/
+│   │   ├── dashboard/
+│   │   ├── classrooms/
+│   │   ├── materials/
+│   │   ├── student/
+│   │   └── activities/
 │   │
 │   └── css/
-│       └── app.css               # Styling dengan Tailwind CSS
+│       └── app.css
 │
 ├── routes/
-│   └── web.php                   # Definisi URL/routing
+│   └── web.php
 │
-└── public/                       # File publik (gambar, dll)
+└── public/
 ```
 
 ---
 
-## � Modul Utama Sistem
+## Modul Utama Sistem
 
 ### 1. Modul Autentikasi (`AuthController`)
 
